@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform.tfvars
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
